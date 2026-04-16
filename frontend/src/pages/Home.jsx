@@ -378,8 +378,8 @@ const HomePage = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">E-Mail</h3>
-                    <a href="mailto:sh-rein@mail.de" className="text-teal-600 hover:text-teal-700 font-medium">
-                      sh-rein@mail.de
+                    <a href="mailto:info@sh-rein.de" className="text-teal-600 hover:text-teal-700 font-medium">
+                      info@sh-rein.de
                     </a>
                   </div>
                 </div>

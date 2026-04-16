@@ -27,7 +27,7 @@ const ImpressumPage = () => {
                 <strong>Telefon:</strong> <a href="tel:+4915563277974" className="text-teal-600 hover:text-teal-700">+49 155 63277974</a>
               </p>
               <p className="text-gray-700">
-                <strong>E-Mail:</strong> <a href="mailto:sh-rein@mail.de" className="text-teal-600 hover:text-teal-700">sh-rein@mail.de</a>
+                <strong>E-Mail:</strong> <a href="mailto:info@sh-rein.de" className="text-teal-600 hover:text-teal-700">info@sh-rein.de</a>
               </p>
             </div>
 

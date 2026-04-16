@@ -42,8 +42,9 @@ const SEO = ({
       <meta name="ICBM" content="54.1953, 9.0947" />
       
       {/* Contact Information */}
-      <meta name="contact" content="sh-rein@mail.de" />
+      <meta name="contact" content="info@sh-rein.de" />
       <meta name="author" content="SH-REIN Reinigungsdienste" />
+      <meta name="url" content="https://www.sh-rein.de" />
       
       {/* Schema.org LocalBusiness */}
       <script type="application/ld+json">
@@ -52,9 +53,10 @@ const SEO = ({
           "@type": "LocalBusiness",
           "name": "SH-REIN Reinigungsdienste",
           "image": "https://customer-assets.emergentagent.com/job_rein-sh-de/artifacts/ts19tpyp_snapedit_1745798583095.png",
-          "@id": "https://sh-rein.de",
-          "url": "https://sh-rein.de",
+          "@id": "https://www.sh-rein.de",
+          "url": "https://www.sh-rein.de",
           "telephone": "+4915563277974",
+          "email": "info@sh-rein.de",
           "priceRange": "€€",
           "address": {
             "@type": "PostalAddress",

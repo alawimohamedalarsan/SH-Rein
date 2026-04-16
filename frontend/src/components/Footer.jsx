@@ -98,9 +98,16 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 text-teal-400 flex-shrink-0" />
-                <a href="mailto:sh-rein@mail.de" className="text-sm text-gray-400 hover:text-teal-400 transition-colors duration-200">
-                  sh-rein@mail.de
+                <a href="mailto:info@sh-rein.de" className="text-sm text-gray-400 hover:text-teal-400 transition-colors duration-200">
+                  info@sh-rein.de
                 </a>
+              </li>
+              <li className="flex items-center gap-3">
+                <span className="text-sm text-gray-400">
+                  🌐 <a href="https://www.sh-rein.de" className="text-teal-400 hover:text-teal-300 transition-colors duration-200">
+                    www.sh-rein.de
+                  </a>
+                </span>
               </li>
             </ul>
           </div>

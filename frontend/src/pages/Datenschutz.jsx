@@ -18,7 +18,7 @@ const DatenschutzPage = () => {
               <p className="text-gray-700">Alawi Mohamed Alarsan</p>
               <p className="text-gray-700">SH-REIN | Weddingstedter Str. 46, 25746 Heide</p>
               <p className="text-gray-700">
-                E-Mail: <a href="mailto:sh-rein@mail.de" className="text-teal-600 hover:text-teal-700">sh-rein@mail.de</a>
+                E-Mail: <a href="mailto:info@sh-rein.de" className="text-teal-600 hover:text-teal-700">info@sh-rein.de</a>
               </p>
               <p className="text-gray-700">
                 Tel.: <a href="tel:+4915563277974" className="text-teal-600 hover:text-teal-700">0155 63277974</a>
@@ -115,7 +115,7 @@ const DatenschutzPage = () => {
             </p>
             <div className="mb-6 p-4 bg-gray-100 rounded-lg">
               <p className="text-gray-700">
-                <strong>E-Mail:</strong> <a href="mailto:sh-rein@mail.de" className="text-teal-600 hover:text-teal-700">sh-rein@mail.de</a>
+                <strong>E-Mail:</strong> <a href="mailto:info@sh-rein.de" className="text-teal-600 hover:text-teal-700">info@sh-rein.de</a>
               </p>
               <p className="text-gray-700">
                 <strong>Postalisch:</strong> SH-REIN, Weddingstedter Str. 46, 25746 Heide
