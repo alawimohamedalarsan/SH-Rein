@@ -9,6 +9,9 @@ const SEO = ({
 }) => {
   return (
     <Helmet>
+      {/* Google Search Console Verification */}
+      <meta name="google-site-verification" content="AFH9bqA6uqa5poe76ZJ10tZX0wye7S0guzT4l5zSj58" />
+      
       {/* Basic Meta Tags */}
       <title>{title}</title>
       <meta name="description" content={description} />
