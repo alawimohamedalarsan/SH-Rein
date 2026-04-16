@@ -1,9 +1,9 @@
 import { Helmet } from 'react-helmet-async';
 
 const SEO = ({ 
-  title = "SH-REIN - Professionelle Reinigungsdienste in Schleswig-Holstein",
-  description = "SH-REIN: Ihr zuverlässiger Reinigungsdienst in Heide, Büsum, Tönning & ganz Schleswig-Holstein. ✓ Hotels ✓ Büros ✓ Winterdienst ✓ Sie bestimmen den Preis! ☎ 0155 63277974",
-  keywords = "Reinigungsdienst Heide, Reinigungsfirma Schleswig-Holstein, Hotelreinigung Büsum, Büroreinigung Tönning, Winterdienst Sankt Peter-Ording, Fensterreinigung Wesselburen, Hausmeisterservice Meldorf, Gebäudereinigung Friedrichstadt",
+  title = "SH-REIN - Reinigungsfirma in Heide, Büsum, Tönning, Sankt Peter-Ording | Schleswig-Holstein",
+  description = "SH-REIN: Professionelle Reinigungsfirma in Heide, Büsum, Tönning, Sankt Peter-Ording, Wesselburen, Meldorf & Friedrichstadt. ✓ Hotelreinigung ✓ Büroreinigung ✓ Winterdienst ✓ Malerarbeiten ✓ 24/7 Service ☎ 0155 63277974",
+  keywords = "Reinigungsfirma Heide, Reinigungsdienst Büsum, Gebäudereinigung Tönning, Hotelreinigung Sankt Peter-Ording, Büroreinigung Wesselburen, Reinigungsservice Meldorf, Hausmeisterservice Friedrichstadt, Winterdienst Schleswig-Holstein, Schneeräumung Heide, Fensterreinigung Büsum, Treppenhausreinigung Tönning, Malerarbeiten Sankt Peter-Ording, Grundreinigung Wesselburen, Unterhaltsreinigung Meldorf, Baureinigung Friedrichstadt, Reinigungsfirma Schleswig-Holstein",
   canonical = "https://sh-rein.de",
   type = "website"
 }) => {
@@ -90,15 +90,106 @@ const SEO = ({
             "https://business.google.com/sh-rein"
           ],
           "areaServed": [
-            "Heide",
-            "Büsum",
-            "Tönning",
-            "Sankt Peter-Ording",
-            "Wesselburen",
-            "Meldorf",
-            "Friedrichstadt"
+            {
+              "@type": "City",
+              "name": "Heide",
+              "containedIn": {
+                "@type": "State",
+                "name": "Schleswig-Holstein"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "Büsum",
+              "containedIn": {
+                "@type": "State",
+                "name": "Schleswig-Holstein"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "Tönning",
+              "containedIn": {
+                "@type": "State",
+                "name": "Schleswig-Holstein"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "Sankt Peter-Ording",
+              "containedIn": {
+                "@type": "State",
+                "name": "Schleswig-Holstein"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "Wesselburen",
+              "containedIn": {
+                "@type": "State",
+                "name": "Schleswig-Holstein"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "Meldorf",
+              "containedIn": {
+                "@type": "State",
+                "name": "Schleswig-Holstein"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "Friedrichstadt",
+              "containedIn": {
+                "@type": "State",
+                "name": "Schleswig-Holstein"
+              }
+            },
+            {
+              "@type": "State",
+              "name": "Schleswig-Holstein"
+            }
           ],
-          "description": description
+          "description": description,
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Reinigungsdienstleistungen",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Hotelreinigung",
+                  "description": "Professionelle Reinigung für Hotels und Ferienhäuser"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Büroreinigung",
+                  "description": "Gewerbliche Büroreinigung und Gebäudereinigung"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Winterdienst",
+                  "description": "Schneeräumung und Streudienst"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Malerarbeiten",
+                  "description": "Professionelle Malerarbeiten Innen und Außen"
+                }
+              }
+            ]
+          }
         })}
       </script>
       

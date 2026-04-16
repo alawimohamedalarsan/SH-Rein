@@ -35,7 +35,7 @@ const HomePage = () => {
       icon: Snowflake,
       title: "Winterdienst",
       description: "Schneeräumung, Streudienst und Winterbetreuung – damit Sie sicher durch den Winter kommen!",
-      image: "https://images.unsplash.com/photo-1612119025448-c925ea4f3b94?w=800"
+      image: "https://images.unsplash.com/photo-1771547733567-db0d92768db6?crop=entropy&cs=srgb&fm=jpg&q=85&w=800"
     },
     {
       icon: Wrench,
@@ -47,7 +47,7 @@ const HomePage = () => {
       icon: Paintbrush,
       title: "Malerarbeiten",
       description: "Professionelle Malerarbeiten für Innen und Außen – frische Farben für Ihre Räume!",
-      image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800"
+      image: "https://images.unsplash.com/photo-1688372198189-de6a51777a81?crop=entropy&cs=srgb&fm=jpg&q=85&w=800"
     },
     {
       icon: Leaf,
@@ -102,7 +102,7 @@ const HomePage = () => {
           </h1>
           
           <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto leading-relaxed">
-            Dampfreinigung · Grundreinigung · Bio-Reinigung · Baureinigung
+            Dampfreinigung · Grundreinigung · Umweltfreundliche Reinigung · Baureinigung
           </p>
           
           <p className="text-lg md:text-xl mb-10 max-w-2xl mx-auto">
