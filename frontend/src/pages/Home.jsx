@@ -72,6 +72,12 @@ const HomePage = () => {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEO 
+        title="SH-REIN - Professionelle Reinigungsdienste in Schleswig-Holstein | Heide, Büsum, Tönning"
+        description="SH-REIN: Ihr zuverlässiger Reinigungsdienst in Heide, Büsum, Tönning & ganz Schleswig-Holstein. ✓ Hotels ✓ Büros ✓ Winterdienst ✓ Flexible Preise ✓ 24/7 Service. Jetzt anrufen: 0155 63277974"
+        keywords="Reinigungsdienst Heide, Reinigungsfirma Schleswig-Holstein, Hotelreinigung Büsum, Büroreinigung Tönning, Winterdienst Sankt Peter-Ording, Hausmeisterservice Wesselburen, Gebäudereinigung Meldorf"
+        canonical="https://sh-rein.de"
+      />
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
