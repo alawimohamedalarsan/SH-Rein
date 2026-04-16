@@ -8,35 +8,51 @@ const GaleriePage = () => {
   const beforeAfterProjects = [
     {
       id: 1,
-      title: "Büroreinigung",
+      title: "Hotelzimmer Komplettreinigung",
       location: "Heide, Schleswig-Holstein",
-      before: "https://images.unsplash.com/photo-1566699270403-3f7e3f340664",
-      after: "https://images.unsplash.com/photo-1756037020659-6f9d3418f6b6",
-      description: "Vollständige Büroreinigung mit Organisationssystem"
+      before: "https://images.pexels.com/photos/7703298/pexels-photo-7703298.jpeg",
+      after: "https://images.unsplash.com/photo-1686178827149-6d55c72d81df",
+      description: "Vollständige Zimmerreinigung mit Bettwäsche-Service und Staubsaugen"
     },
     {
       id: 2,
-      title: "Küchenreinigung",
+      title: "Boden & Teppichreinigung",
       location: "Büsum, Schleswig-Holstein",
-      before: "https://images.unsplash.com/photo-1516775448597-64ce06b9754e",
-      after: "https://images.unsplash.com/photo-1765277789240-c59006486eea",
-      description: "Tiefenreinigung der Küche mit kompletter Auffrischung"
+      before: "https://images.pexels.com/photos/4046082/pexels-photo-4046082.jpeg",
+      after: "https://images.unsplash.com/photo-1740657254989-42fe9c3b8cce",
+      description: "Professionelle Bodenreinigung mit Spezialreinigern"
     },
     {
       id: 3,
-      title: "Kinderzimmer Reinigung",
+      title: "Büro Grundreinigung",
       location: "Sankt Peter-Ording",
-      before: "https://images.pexels.com/photos/4046082/pexels-photo-4046082.jpeg",
-      after: "https://images.unsplash.com/photo-1765277789294-30f110b93a40",
-      description: "Kinderzimmer organisiert und gereinigt"
+      before: "https://images.unsplash.com/photo-1566699270403-3f7e3f340664",
+      after: "https://images.pexels.com/photos/6197116/pexels-photo-6197116.jpeg",
+      description: "Komplette Büroreinigung mit Desinfektion durch unser Team"
     },
     {
       id: 4,
-      title: "Schlafzimmer Grundreinigung",
+      title: "Fenster & Glasreinigung",
       location: "Tönning, Schleswig-Holstein",
-      before: "https://images.pexels.com/photos/7703298/pexels-photo-7703298.jpeg",
-      after: "https://images.unsplash.com/photo-1775590766052-ee31110731f8",
-      description: "Komplette Schlafzimmerreinigung mit Neuordnung"
+      before: "https://images.unsplash.com/photo-1516775448597-64ce06b9754e",
+      after: "https://images.unsplash.com/photo-1581578731548-c64695cc6952",
+      description: "Streifenfreie Fenster- und Oberflächenreinigung"
+    },
+    {
+      id: 5,
+      title: "Teppichreinigung & Tiefenreinigung",
+      location: "Wesselburen, Schleswig-Holstein",
+      before: "https://images.pexels.com/photos/4046082/pexels-photo-4046082.jpeg",
+      after: "https://images.unsplash.com/photo-1742483359033-13315b247c74",
+      description: "Professionelle Teppichreinigung mit modernster Technik"
+    },
+    {
+      id: 6,
+      title: "Team-Grundreinigung",
+      location: "Meldorf, Schleswig-Holstein",
+      before: "https://images.unsplash.com/photo-1566699270403-3f7e3f340664",
+      after: "https://images.pexels.com/photos/6195129/pexels-photo-6195129.jpeg",
+      description: "Vollständige Reinigung durch unser professionelles Team"
     }
   ];
 
