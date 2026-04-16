@@ -53,6 +53,7 @@ const SEO = ({
           "@type": "LocalBusiness",
           "name": "SH-REIN Reinigungsdienste",
           "image": "https://customer-assets.emergentagent.com/job_rein-sh-de/artifacts/ts19tpyp_snapedit_1745798583095.png",
+          "logo": "https://customer-assets.emergentagent.com/job_rein-sh-de/artifacts/ts19tpyp_snapedit_1745798583095.png",
           "@id": "https://www.sh-rein.de",
           "url": "https://www.sh-rein.de",
           "telephone": "+4915563277974",
@@ -98,6 +99,30 @@ const SEO = ({
             "Friedrichstadt"
           ],
           "description": description
+        })}
+      </script>
+      
+      {/* Schema.org Organization for Logo */}
+      <script type="application/ld+json">
+        {JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "SH-REIN",
+          "alternateName": "SH-REIN Reinigungsdienste",
+          "url": "https://www.sh-rein.de",
+          "logo": "https://customer-assets.emergentagent.com/job_rein-sh-de/artifacts/ts19tpyp_snapedit_1745798583095.png",
+          "image": "https://customer-assets.emergentagent.com/job_rein-sh-de/artifacts/ts19tpyp_snapedit_1745798583095.png",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+4915563277974",
+            "contactType": "customer service",
+            "email": "info@sh-rein.de",
+            "areaServed": "DE",
+            "availableLanguage": ["German", "Arabic"]
+          },
+          "sameAs": [
+            "https://business.google.com/sh-rein"
+          ]
         })}
       </script>
     </Helmet>
