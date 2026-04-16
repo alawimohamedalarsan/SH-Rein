@@ -3,6 +3,7 @@ import { Button } from '../components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../components/ui/card';
 import { Phone, Mail, MapPin, Clock, CheckCircle2, Sparkles, Home, Building2, School, Leaf, Snowflake, Wrench, Paintbrush } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import SEO from '../components/SEO';
 
 const HomePage = () => {
   const services = [
