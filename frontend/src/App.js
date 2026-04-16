@@ -5,6 +5,7 @@ import { Toaster } from "./components/ui/sonner";
 import { HelmetProvider } from 'react-helmet-async';
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import CookieConsent from "./components/CookieConsent";
 import HomePage from "./pages/Home";
 import KontaktPage from "./pages/Kontakt";
 import ImpressumPage from "./pages/Impressum";
@@ -29,6 +30,7 @@ function App() {
             </Routes>
           </div>
           <Footer />
+          <CookieConsent />
           <Toaster position="top-right" />
         </BrowserRouter>
       </div>
