@@ -12,12 +12,15 @@ const Footer = () => {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 bg-gradient-to-br from-teal-500 to-blue-600 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-lg">SR</span>
+              <div className="relative">
+                <div className="w-10 h-10 bg-gradient-to-br from-teal-500 to-blue-600 rounded-lg flex items-center justify-center">
+                  <span className="text-white font-bold text-lg">SH</span>
+                </div>
+                <div className="absolute -bottom-1 -right-1 w-3 h-3 bg-teal-400 rounded-full border-2 border-gray-900"></div>
               </div>
               <div>
                 <h3 className="text-lg font-bold">SH-REIN</h3>
-                <p className="text-xs text-gray-400">Reinigungsdienste</p>
+                <p className="text-xs text-gray-400">Schleswig-Holstein Reinigung</p>
               </div>
             </div>
             <p className="text-sm text-gray-400 leading-relaxed">

@@ -161,11 +161,14 @@ const KontaktPage = () => {
                     name="message"
                     value={formData.message}
                     onChange={handleChange}
-                    placeholder="Beschreiben Sie Ihre Anfrage..."
+                    placeholder="Beschreiben Sie Ihre Anfrage... (Bitte nennen Sie auch Ihr Budget oder was Sie vorher bezahlt haben)"
                     rows={6}
                     required
                     className="border-gray-300 focus:border-teal-500 focus:ring-teal-500"
                   />
+                  <p className="text-xs text-gray-500 mt-1">
+                    💡 Tipp: Teilen Sie uns mit, welchen Preis Sie gewohnt sind oder was für Sie fair wäre – wir passen uns Ihrem Budget an!
+                  </p>
                 </div>
 
                 <Button
@@ -189,9 +192,16 @@ const KontaktPage = () => {
           <div className="space-y-8">
             <Card className="border-none shadow-xl bg-gradient-to-br from-teal-500 to-blue-600 text-white">
               <CardHeader>
-                <CardTitle className="text-2xl">Kostenlose Erstberatung</CardTitle>
+                <CardTitle className="text-2xl">Flexible Preisgestaltung</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
+                <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4 mb-4">
+                  <p className="font-semibold text-lg mb-2">💰 Sie bestimmen den Preis!</p>
+                  <p className="text-sm">
+                    Nennen Sie uns einfach Ihr Budget oder was Sie bei Ihrer vorherigen Firma bezahlt haben. 
+                    Wir bieten Ihnen die gleiche oder bessere Qualität zu Ihrem Preis!
+                  </p>
+                </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="h-6 w-6 flex-shrink-0 mt-1" />
                   <p>Unverbindliche Beratung zu Ihren Reinigungsbedürfnissen</p>

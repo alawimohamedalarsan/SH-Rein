@@ -36,12 +36,15 @@ const Header = () => {
         <div className="flex justify-between items-center">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3 group">
-            <div className="w-12 h-12 bg-gradient-to-br from-teal-500 to-blue-600 rounded-lg flex items-center justify-center shadow-md group-hover:shadow-lg transition-shadow duration-300">
-              <span className="text-white font-bold text-xl">SR</span>
+            <div className="relative">
+              <div className="w-12 h-12 bg-gradient-to-br from-teal-500 to-blue-600 rounded-lg flex items-center justify-center shadow-md group-hover:shadow-lg transition-all duration-300 group-hover:scale-105">
+                <span className="text-white font-bold text-xl">SH</span>
+              </div>
+              <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-teal-400 rounded-full border-2 border-white"></div>
             </div>
             <div className="hidden sm:block">
-              <h1 className="text-xl font-bold text-gray-900">SH-REIN</h1>
-              <p className="text-xs text-gray-600">Reinigungsdienste</p>
+              <h1 className="text-xl font-bold text-gray-900 leading-tight">SH-REIN</h1>
+              <p className="text-xs text-gray-600 leading-tight">Schleswig-Holstein Reinigung</p>
             </div>
           </Link>
 

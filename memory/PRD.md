@@ -8,6 +8,8 @@ Build a professional website for SH-REIN cleaning company in Germany (Schleswig-
 - Integrated with Google Maps
 - Convincing for customers
 - Targets all Schleswig-Holstein region
+- Show company logo and explain SH-REIN means Schleswig-Holstein Reinigung
+- Highlight flexible pricing: customers can set their own price or match previous provider's pricing
 
 ## User Personas
 1. **Hotel Owners** - Need reliable cleaning services for guest room turnovers
@@ -25,6 +27,7 @@ Build a professional website for SH-REIN cleaning company in Germany (Schleswig-
 - Mobile responsive design
 - German language content
 - Legal compliance pages (Impressum, Datenschutz)
+- Flexible pricing section explaining customer-set pricing
 
 ### Non-Functional Requirements
 - Professional, modern design
@@ -33,26 +36,49 @@ Build a professional website for SH-REIN cleaning company in Germany (Schleswig-
 - SEO-optimized structure
 - Trust-building design elements
 
-## What's Been Implemented (December 16, 2025)
+## What's Been Implemented (December 16, 2025 - Updated)
+
+### Design Updates
+- **Logo Enhancement**: Added professional SH logo with teal dot indicator
+- **Brand Clarification**: Clearly shows "SH-REIN (Schleswig-Holstein Reinigungsdienste)" in hero and header
+- **Better Images**: Replaced all service images with higher-quality, more professional photos
+  - Modern office spaces for hotel/business services
+  - Professional cleaning team photos
+  - Eco-friendly cleaning products
+  - Real cleaning scenarios
+
+### New Features Added
+1. **Flexible Pricing Section** (Homepage)
+   - "Sie bestimmen den Preis!" (You determine the price!)
+   - 3-step process explanation
+   - Customer promise box highlighting budget flexibility
+   - Message: "Tell us what you paid before or your fair price"
+
+2. **Enhanced Contact Form** (Kontakt Page)
+   - Updated placeholder text to encourage customers to share their budget
+   - Helpful tip below message field about flexible pricing
+   - Flexible Pricing card replacing generic consultation card
 
 ### Frontend Structure
 - **Homepage** (`/app/frontend/src/pages/Home.jsx`)
-  - Hero section with compelling CTA
-  - Service overview cards (5 services)
+  - Hero section with SH-REIN explanation
+  - NEW: Flexible Pricing section with 3-step process
+  - Service overview cards (5 services) with better images
   - Trust indicators and features
   - Service areas display (7 cities in Schleswig-Holstein)
   - Special offer section (30% discount for new customers)
   - Contact information with Google Maps
   
 - **Services Page** (`/app/frontend/src/pages/Leistungen.jsx`)
-  - Detailed service descriptions with images
+  - Updated with better professional images
+  - Detailed service descriptions
   - Special cleaning methods section
   - "Why Choose Us" benefits
   - CTA section
 
 - **Contact Page** (`/app/frontend/src/pages/Kontakt.jsx`)
-  - Contact form (Name, Email, Phone, Subject, Message)
-  - Contact cards (Phone, Email, Address)
+  - Contact form with budget-friendly messaging
+  - Flexible Pricing card highlighting customer-set pricing
   - Google Maps integration
   - Form validation with toast notifications
 
@@ -62,12 +88,15 @@ Build a professional website for SH-REIN cleaning company in Germany (Schleswig-
 
 ### Components
 - **Header** (`/app/frontend/src/components/Header.jsx`)
+  - Updated logo with SH branding and teal indicator dot
+  - Shows "Schleswig-Holstein Reinigung" subtitle
   - Sticky navigation
   - Mobile responsive menu
   - Call-to-action button
   
 - **Footer** (`/app/frontend/src/components/Footer.jsx`)
-  - Company info
+  - Updated logo matching header
+  - Company info with brand clarification
   - Quick links
   - Services list
   - Contact details
@@ -79,6 +108,14 @@ Build a professional website for SH-REIN cleaning company in Germany (Schleswig-
 - Smooth transitions and hover effects
 - Custom scrollbar styling
 - Professional gradients (not overdone)
+- Enhanced logo with gradient and indicator dot
+
+### Unique Selling Proposition
+**"Sie bestimmen den Preis!"** - Revolutionary pricing model where:
+- Customers can set their own budget
+- Match previous cleaning service prices
+- No pressure, flexible pricing
+- Same quality, customer's price
 
 ### Services Offered
 1. Hotels - Room and facility cleaning
@@ -112,6 +149,7 @@ Build a professional website for SH-REIN cleaning company in Germany (Schleswig-
 - Service pricing calculator
 - Image gallery for completed projects
 - FAQ section
+- Actual company logo file/image (currently using text-based logo)
 
 ### P2 - Nice to Have
 - Multi-language support (German/English)
@@ -135,13 +173,17 @@ Build a professional website for SH-REIN cleaning company in Germany (Schleswig-
    - Star rating display
    - Customer photos/names (with permission)
 
-3. **Implement Booking System**
+3. **Upload Real Company Logo**
+   - Replace text-based logo with actual company logo image
+   - Ensure logo appears in header, footer, and favicon
+
+4. **Implement Booking System**
    - Calendar integration
    - Service selection
    - Price estimation
    - Booking confirmation emails
 
-4. **SEO Optimization**
+5. **SEO Optimization**
    - Meta tags for all pages
    - Structured data (Schema.org)
    - Sitemap.xml
@@ -149,7 +191,7 @@ Build a professional website for SH-REIN cleaning company in Germany (Schleswig-
    - Google Search Console integration
    - Local business SEO optimization
 
-5. **Domain Setup**
+6. **Domain Setup**
    - Purchase .de domain (sh-rein.de)
    - SSL certificate setup
    - DNS configuration
@@ -170,3 +212,4 @@ Build a professional website for SH-REIN cleaning company in Germany (Schleswig-
 - Bounce rate
 - Mobile vs desktop traffic
 - Geographic distribution of visitors
+- Customer-set price conversion rate

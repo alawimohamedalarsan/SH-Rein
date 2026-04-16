@@ -10,31 +10,31 @@ const HomePage = () => {
       icon: Building2,
       title: "Hotels",
       description: "Wir bringen Glanz in jedes Hotelzimmer, damit Ihre Gäste sich wie Könige fühlen!",
-      image: "https://images.pexels.com/photos/6196677/pexels-photo-6196677.jpeg"
+      image: "https://images.unsplash.com/photo-1718220216044-006f43e3a9b1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxjbGVhbiUyMG9mZmljZXxlbnwwfHx8fDE3NzYzMDE1NjJ8MA&ixlib=rb-4.1.0&q=85"
     },
     {
       icon: Home,
       title: "Ferienhäuser & Ferienwohnungen",
       description: "Ihr Zuhause, unser Reinigungsparadies – blitzblank und einladend!",
-      image: "https://images.unsplash.com/photo-1720772569819-b18d48a77ca9"
+      image: "https://images.unsplash.com/photo-1720772569819-b18d48a77ca9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBjbGVhbmluZyUyMHRlYW18ZW58MHx8fHwxNzc2MzAxNTU3fDA&ixlib=rb-4.1.0&q=85"
     },
     {
       icon: Building2,
       title: "Büro",
       description: "Wir machen Büros so sauber, dass selbst der Staub sich schämt!",
-      image: "https://images.unsplash.com/photo-1603712725038-e9334ae8f39f"
+      image: "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwzfHxjbGVhbiUyMG9mZmljZXxlbnwwfHx8fDE3NzYzMDE1NjJ8MA&ixlib=rb-4.1.0&q=85"
     },
     {
       icon: School,
       title: "Schulen & Kindergärten",
       description: "Für strahlende Klassenzimmer und glückliche Kinder – Sauberkeit ist unser Motto!",
-      image: "https://images.pexels.com/photos/6195129/pexels-photo-6195129.jpeg"
+      image: "https://images.pexels.com/photos/6195121/pexels-photo-6195121.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
     },
     {
       icon: Leaf,
       title: "Hausmeister & Garten",
       description: "Wir können Gärten reinigen und pflegen, alles reparieren, das Haus streichen und elektrische Störungen beheben.",
-      image: "https://images.unsplash.com/photo-1614555199894-d1df9b97d301"
+      image: "https://images.unsplash.com/photo-1650964336589-96b3f1719a7b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxlY28lMjBjbGVhbmluZyUyMHByb2R1Y3RzfGVufDB8fHx8MTc3NjMwMTU2NXww&ixlib=rb-4.1.0&q=85"
     }
   ];
 
@@ -72,7 +72,8 @@ const HomePage = () => {
           
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
             <span className="block">SH-REIN</span>
-            <span className="block text-3xl md:text-5xl mt-2 text-teal-300">Reinigungsdienst & Hausmeister</span>
+            <span className="block text-2xl md:text-3xl mt-2 text-teal-200 font-medium">(Schleswig-Holstein Reinigungsdienste)</span>
+            <span className="block text-3xl md:text-5xl mt-3 text-teal-300">Reinigungsdienst & Hausmeister</span>
           </h1>
           
           <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto leading-relaxed">
@@ -203,6 +204,66 @@ const HomePage = () => {
                 {area}
               </span>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Flexible Pricing Section */}
+      <section className="py-20 bg-gradient-to-br from-teal-600 via-blue-600 to-blue-700 text-white">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <div className="inline-block mb-4">
+              <Sparkles className="h-12 w-12 text-yellow-300 mx-auto mb-2" />
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">
+              Sie bestimmen den Preis!
+            </h2>
+            <p className="text-xl md:text-2xl leading-relaxed max-w-3xl mx-auto">
+              Bei SH-REIN arbeiten wir nach <strong>Ihrem Budget</strong>. Sagen Sie uns einfach, was Sie gewohnt sind zu zahlen oder welcher Preis für Sie fair ist – wir machen es möglich!
+            </p>
+          </div>
+          
+          <div className="bg-white/10 backdrop-blur-md rounded-2xl p-8 mb-10 border border-white/20">
+            <h3 className="text-2xl font-bold mb-6 text-center">Wie funktioniert es?</h3>
+            <div className="grid md:grid-cols-3 gap-6">
+              <div className="text-center">
+                <div className="w-16 h-16 bg-teal-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <span className="text-3xl font-bold text-blue-900">1</span>
+                </div>
+                <h4 className="font-semibold text-lg mb-2">Kontaktieren Sie uns</h4>
+                <p className="text-sm opacity-90">Erzählen Sie uns von Ihrem Reinigungsbedarf</p>
+              </div>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-teal-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <span className="text-3xl font-bold text-blue-900">2</span>
+                </div>
+                <h4 className="font-semibold text-lg mb-2">Nennen Sie Ihren Preis</h4>
+                <p className="text-sm opacity-90">Was haben Sie vorher bezahlt? Was ist Ihr Budget?</p>
+              </div>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-teal-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <span className="text-3xl font-bold text-blue-900">3</span>
+                </div>
+                <h4 className="font-semibold text-lg mb-2">Wir passen uns an</h4>
+                <p className="text-sm opacity-90">Faire Preise, gleiche Qualität!</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-yellow-400 text-blue-900 rounded-2xl p-6 mb-8">
+            <div className="flex items-start gap-4">
+              <div className="flex-shrink-0">
+                <div className="w-12 h-12 bg-blue-900 rounded-full flex items-center justify-center">
+                  <span className="text-2xl">💡</span>
+                </div>
+              </div>
+              <div>
+                <h4 className="font-bold text-xl mb-2">Unser Versprechen:</h4>
+                <p className="leading-relaxed">
+                  <strong>"Bestimmen Sie den Preis, der zu Ihrer Arbeit passt, oder nennen Sie uns, was Sie bei Ihrer vorherigen Firma bezahlt haben – wir bieten Ihnen die gleiche oder bessere Qualität zu Ihrem Preis!"</strong>
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
