@@ -1,6 +1,6 @@
 import React from 'react';
 import { Card, CardContent } from '../components/ui/card';
-import { Building2, Home, School, Leaf, Sparkles, CheckCircle2 } from 'lucide-react';
+import { Building2, Home, School, Leaf, Sparkles, CheckCircle2, Snowflake, Wrench, Paintbrush } from 'lucide-react';
 
 const LeistungenPage = () => {
   const services = [
@@ -61,16 +61,58 @@ const LeistungenPage = () => {
       image: "https://images.pexels.com/photos/6195121/pexels-photo-6195121.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
     },
     {
+      icon: Snowflake,
+      title: "Winterdienst",
+      description: "Sicher durch die kalte Jahreszeit – professioneller Winterdienst für Ihre Immobilie!",
+      details: [
+        "Schneeräumung von Gehwegen und Parkplätzen",
+        "Streudienst bei Glatteis",
+        "24/7 Bereitschaftsdienst im Winter",
+        "Dachenteisungen bei Bedarf",
+        "Schnelle Reaktionszeiten",
+        "Dokumentation für Verkehrssicherheit"
+      ],
+      image: "https://images.unsplash.com/photo-1612119025448-c925ea4f3b94?w=800"
+    },
+    {
+      icon: Wrench,
+      title: "Reparaturen & Instandhaltung",
+      description: "Schnelle Hilfe bei kleinen und mittleren Reparaturen – zuverlässig und fachmännisch!",
+      details: [
+        "Elektrische Kleinreparaturen",
+        "Sanitär-Instandsetzungen",
+        "Türen und Schlösser reparieren",
+        "Montagearbeiten aller Art",
+        "Möbelaufbau und -reparatur",
+        "Schnelle Problemlösungen"
+      ],
+      image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800"
+    },
+    {
+      icon: Paintbrush,
+      title: "Malerarbeiten",
+      description: "Professionelle Malerarbeiten für Innen und Außen – neue Farben für Ihre Räume!",
+      details: [
+        "Innen- und Außenanstriche",
+        "Tapezierarbeiten",
+        "Renovierungsanstriche",
+        "Fassadenanstriche",
+        "Farbberatung inklusive",
+        "Saubere und ordentliche Ausführung"
+      ],
+      image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800"
+    },
+    {
       icon: Leaf,
       title: "Hausmeister & Gartenservice",
-      description: "Wir können Gärten reinigen und pflegen, alles reparieren, das Haus streichen und elektrische Störungen beheben.",
+      description: "Gartenpflege und allgemeine Hausmeisterdienste – wir kümmern uns um alles!",
       details: [
         "Gartenpflege und Rasenmähen",
-        "Winterdienst und Schneeräumung",
-        "Kleine Reparaturen",
-        "Malerarbeiten",
-        "Elektrische Instandsetzungen",
-        "Hausmeisterdienste nach Bedarf"
+        "Heckenschnitt und Baumpflege",
+        "Unkrautbekämpfung",
+        "Allgemeine Hausmeisterdienste",
+        "Regelmäßige Kontrollen",
+        "Individuelle Servicepakete"
       ],
       image: "https://images.unsplash.com/photo-1650964336589-96b3f1719a7b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxlY28lMjBjbGVhbmluZyUyMHByb2R1Y3RzfGVufDB8fHx8MTc3NjMwMTU2NXww&ixlib=rb-4.1.0&q=85"
     }

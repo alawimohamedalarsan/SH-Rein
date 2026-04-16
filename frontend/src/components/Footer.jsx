@@ -12,12 +12,11 @@ const Footer = () => {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="relative">
-                <div className="w-10 h-10 bg-gradient-to-br from-teal-500 to-blue-600 rounded-lg flex items-center justify-center">
-                  <span className="text-white font-bold text-lg">SH</span>
-                </div>
-                <div className="absolute -bottom-1 -right-1 w-3 h-3 bg-teal-400 rounded-full border-2 border-gray-900"></div>
-              </div>
+              <img 
+                src="https://customer-assets.emergentagent.com/job_rein-sh-de/artifacts/ts19tpyp_snapedit_1745798583095.png"
+                alt="SH-REIN Logo"
+                className="h-10 w-auto object-contain"
+              />
               <div>
                 <h3 className="text-lg font-bold">SH-REIN</h3>
                 <p className="text-xs text-gray-400">Schleswig-Holstein Reinigung</p>
@@ -68,9 +67,10 @@ const Footer = () => {
               <li>Hotels & Ferienhäuser</li>
               <li>Büroreinigung</li>
               <li>Schulen & Kindergärten</li>
-              <li>Hausmeisterservice</li>
-              <li>Dampfreinigung</li>
-              <li>Bio-Reinigung</li>
+              <li>Winterdienst</li>
+              <li>Reparaturen & Instandhaltung</li>
+              <li>Malerarbeiten</li>
+              <li>Hausmeisterservice & Garten</li>
             </ul>
           </div>
 

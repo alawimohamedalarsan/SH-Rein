@@ -36,12 +36,11 @@ const Header = () => {
         <div className="flex justify-between items-center">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3 group">
-            <div className="relative">
-              <div className="w-12 h-12 bg-gradient-to-br from-teal-500 to-blue-600 rounded-lg flex items-center justify-center shadow-md group-hover:shadow-lg transition-all duration-300 group-hover:scale-105">
-                <span className="text-white font-bold text-xl">SH</span>
-              </div>
-              <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-teal-400 rounded-full border-2 border-white"></div>
-            </div>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_rein-sh-de/artifacts/ts19tpyp_snapedit_1745798583095.png"
+              alt="SH-REIN Logo"
+              className="h-12 w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+            />
             <div className="hidden sm:block">
               <h1 className="text-xl font-bold text-gray-900 leading-tight">SH-REIN</h1>
               <p className="text-xs text-gray-600 leading-tight">Schleswig-Holstein Reinigung</p>

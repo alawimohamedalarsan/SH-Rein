@@ -1,7 +1,7 @@
 import React from 'react';
 import { Button } from '../components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../components/ui/card';
-import { Phone, Mail, MapPin, Clock, CheckCircle2, Sparkles, Home, Building2, School, Leaf } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, CheckCircle2, Sparkles, Home, Building2, School, Leaf, Snowflake, Wrench, Paintbrush } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const HomePage = () => {
@@ -31,9 +31,27 @@ const HomePage = () => {
       image: "https://images.pexels.com/photos/6195121/pexels-photo-6195121.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
     },
     {
+      icon: Snowflake,
+      title: "Winterdienst",
+      description: "Schneeräumung, Streudienst und Winterbetreuung – damit Sie sicher durch den Winter kommen!",
+      image: "https://images.unsplash.com/photo-1612119025448-c925ea4f3b94?w=800"
+    },
+    {
+      icon: Wrench,
+      title: "Reparaturen & Instandhaltung",
+      description: "Kleine und mittlere Reparaturarbeiten – schnell, zuverlässig und fachmännisch!",
+      image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800"
+    },
+    {
+      icon: Paintbrush,
+      title: "Malerarbeiten",
+      description: "Professionelle Malerarbeiten für Innen und Außen – frische Farben für Ihre Räume!",
+      image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800"
+    },
+    {
       icon: Leaf,
       title: "Hausmeister & Garten",
-      description: "Wir können Gärten reinigen und pflegen, alles reparieren, das Haus streichen und elektrische Störungen beheben.",
+      description: "Gartenpflege, Rasenmähen und allgemeine Hausmeisterdienste nach Bedarf.",
       image: "https://images.unsplash.com/photo-1650964336589-96b3f1719a7b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxlY28lMjBjbGVhbmluZyUyMHByb2R1Y3RzfGVufDB8fHx8MTc3NjMwMTU2NXww&ixlib=rb-4.1.0&q=85"
     }
   ];
