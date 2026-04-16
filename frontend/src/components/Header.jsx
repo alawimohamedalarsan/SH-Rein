@@ -19,6 +19,7 @@ const Header = () => {
   const navItems = [
     { name: 'Home', path: '/' },
     { name: 'Leistungen', path: '/leistungen' },
+    { name: 'Galerie', path: '/galerie' },
     { name: 'Kontakt', path: '/kontakt' },
     { name: 'Impressum', path: '/impressum' },
     { name: 'Datenschutz', path: '/datenschutz' }

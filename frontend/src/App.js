@@ -9,6 +9,7 @@ import KontaktPage from "./pages/Kontakt";
 import ImpressumPage from "./pages/Impressum";
 import DatenschutzPage from "./pages/Datenschutz";
 import LeistungenPage from "./pages/Leistungen";
+import GaleriePage from "./pages/Galerie";
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/leistungen" element={<LeistungenPage />} />
+            <Route path="/galerie" element={<GaleriePage />} />
             <Route path="/kontakt" element={<KontaktPage />} />
             <Route path="/impressum" element={<ImpressumPage />} />
             <Route path="/datenschutz" element={<DatenschutzPage />} />
