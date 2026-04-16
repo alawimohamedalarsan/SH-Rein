@@ -23,6 +23,12 @@ const DatenschutzPage = () => {
               <p className="text-gray-700">
                 Tel.: <a href="tel:+4915563277974" className="text-teal-600 hover:text-teal-700">0155 63277974</a>
               </p>
+              <p className="text-gray-700 mt-2">
+                <strong>USt-IdNr:</strong> DE453514173
+              </p>
+              <p className="text-gray-700">
+                <strong>Steuernummer:</strong> 16/156/04763
+              </p>
             </div>
 
             <h2 className="text-2xl font-semibold text-gray-900 mt-8 mb-4">2. Datenverarbeitung</h2>

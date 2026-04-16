@@ -32,10 +32,29 @@ const ImpressumPage = () => {
             </div>
 
             <h2 className="text-2xl font-semibold text-gray-900 mt-8 mb-4">Umsatzsteuer-ID</h2>
-            <p className="text-gray-700 mb-6">
-              Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:<br />
-              <em className="text-gray-600">[Wird nach Erhalt ergänzt]</em>
-            </p>
+            <div className="mb-6">
+              <p className="text-gray-700 mb-2">
+                <strong>Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:</strong><br />
+                <span className="font-medium">DE453514173</span>
+              </p>
+              <p className="text-gray-700">
+                <strong>Steuernummer:</strong><br />
+                <span className="font-medium">16/156/04763</span>
+              </p>
+            </div>
+
+            <h2 className="text-2xl font-semibold text-gray-900 mt-8 mb-4">Bankverbindung</h2>
+            <div className="mb-6 p-4 bg-gray-50 rounded-lg border border-gray-200">
+              <p className="text-gray-700 mb-2">
+                <strong>Bank:</strong> Sparkasse Mittelholstein
+              </p>
+              <p className="text-gray-700 mb-2">
+                <strong>IBAN:</strong> <span className="font-mono">DE85 2145 0000 0105 7096 20</span>
+              </p>
+              <p className="text-gray-700">
+                <strong>BIC:</strong> <span className="font-mono">NOLADE21RDB</span>
+              </p>
+            </div>
 
             <h2 className="text-2xl font-semibold text-gray-900 mt-8 mb-4">Berufsbezeichnung und berufsrechtliche Regelungen</h2>
             <p className="text-gray-700 mb-6">
