@@ -16,7 +16,7 @@ const LeistungenPage = () => {
         "Flexible Terminplanung",
         "24/7 Notfallservice verfügbar"
       ],
-      image: "https://images.unsplash.com/photo-1718220216044-006f43e3a9b1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxjbGVhbiUyMG9mZmljZXxlbnwwfHx8fDE3NzYzMDE1NjJ8MA&ixlib=rb-4.1.0&q=85"
+      image: "https://r.mobirisesite.com/1439821/assets/images/shop1-h_ml2zsjr6.jpg"
     },
     {
       icon: Home,
@@ -30,7 +30,7 @@ const LeistungenPage = () => {
         "Prüfung auf Schäden und Vollständigkeit",
         "Schlüsselübergabe möglich"
       ],
-      image: "https://images.unsplash.com/photo-1720772569819-b18d48a77ca9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBjbGVhbmluZyUyMHRlYW18ZW58MHx8fHwxNzc2MzAxNTU3fDA&ixlib=rb-4.1.0&q=85"
+      image: "https://r.mobirisesite.com/1439821/assets/images/shop2-h_m9yzwjoz.jpg"
     },
     {
       icon: Building2,
@@ -44,7 +44,7 @@ const LeistungenPage = () => {
         "Sanitäranlagen",
         "Müllentsorgung und Recycling"
       ],
-      image: "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwzfHxjbGVhbiUyMG9mZmljZXxlbnwwfHx8fDE3NzYzMDE1NjJ8MA&ixlib=rb-4.1.0&q=85"
+      image: "https://r.mobirisesite.com/1439821/assets/images/background1-h_ml4a47tz.jpg"
     },
     {
       icon: School,
@@ -58,7 +58,7 @@ const LeistungenPage = () => {
         "Hygienestandards nach Vorschrift",
         "Ferienreinigung und Grundreinigung"
       ],
-      image: "https://images.pexels.com/photos/6195121/pexels-photo-6195121.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      image: "https://r.mobirisesite.com/1439821/assets/images/shop4-h_m9yzxcmf.jpg"
     },
     {
       icon: Snowflake,
@@ -114,7 +114,7 @@ const LeistungenPage = () => {
         "Regelmäßige Kontrollen",
         "Individuelle Servicepakete"
       ],
-      image: "https://images.unsplash.com/photo-1650964336589-96b3f1719a7b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxlY28lMjBjbGVhbmluZyUyMHByb2R1Y3RzfGVufDB8fHx8MTc3NjMwMTU2NXww&ixlib=rb-4.1.0&q=85"
+      image: "https://r.mobirisesite.com/1439821/assets/images/g82465e52a460267f5d0ecfb042a7-h_m9yzy9dh.jpg"
     }
   ];
 
