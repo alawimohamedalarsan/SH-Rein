@@ -28,6 +28,18 @@ const SPOReinigung = () => {
         "Westerhever",
         "Tümlauer Koog"
       ]}
+      reviews={[
+        {
+          stars: 5,
+          text: "Wir haben mehrere Ferienhäuser in SPO. SH-REIN ist einfach top – schnell, gründlich, freundlich!",
+          author: "Martina S., Ferienhausverwaltung"
+        },
+        {
+          stars: 4,
+          text: "Gute Arbeit und die Mitarbeiter sind sehr nett. Preis-Leistung stimmt absolut.",
+          author: "Klaus W., Pensionsbetreiber"
+        }
+      ]}
     />
   );
 };

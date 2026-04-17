@@ -27,6 +27,18 @@ const BuesumReinigung = () => {
         "Norddeich",
         "Süderdeich"
       ]}
+      reviews={[
+        {
+          stars: 5,
+          text: "Für unsere Ferienwohnungen in Büsum perfekt! Sehr schnell zwischen den Gästen, immer blitzsauber.",
+          author: "Familie Petersen, Ferienvermietung"
+        },
+        {
+          stars: 5,
+          text: "Als Hotelbetreiber bin ich sehr zufrieden. Auch am Wochenende erreichbar – das ist Gold wert!",
+          author: "Jan H., Strandhotel Büsum"
+        }
+      ]}
     />
   );
 };

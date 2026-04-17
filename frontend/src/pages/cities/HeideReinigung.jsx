@@ -26,6 +26,18 @@ const HeideReinigung = () => {
         "Nordhastedt",
         "Stelle-Wittenwurth"
       ]}
+      reviews={[
+        {
+          stars: 5,
+          text: "Unser Büro in Heide wird seit 6 Monaten von SH-REIN gereinigt. Absolut zuverlässig und gründlich!",
+          author: "Thomas M., Steuerberatung Heide"
+        },
+        {
+          stars: 4,
+          text: "Sehr flexibel und die Preise sind fair. Nur einmal gab es eine kleine Verzögerung, wurde aber sofort behoben.",
+          author: "Sabine K., Einzelhandel Heide"
+        }
+      ]}
     />
   );
 };

@@ -97,15 +97,12 @@ const HomePage = () => {
           
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
             <span className="block text-6xl md:text-8xl">SH-REIN</span>
-            <span className="block text-3xl md:text-4xl mt-4 text-teal-300">Ihre Nr. 1 Reinigungsfirma in Schleswig-Holstein</span>
+            <span className="block text-3xl md:text-4xl mt-4 text-teal-300">Die Nr. 1 Reinigungsfirma in Schleswig-Holstein</span>
           </h1>
           
-          <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto leading-relaxed font-semibold">
-            Heide · Büsum · Tönning · Sankt Peter-Ording · Wesselburen · Meldorf · Friedrichstadt
-          </p>
-          
           <p className="text-lg md:text-xl mb-10 max-w-2xl mx-auto">
-            <strong>30% Rabatt für Neukunden</strong> – Testen Sie uns KOSTENLOS und erleben Sie echte Qualität!
+            Professionelle Reinigung für Hotels, Ferienhäuser, Büros und mehr<br/>
+            <strong className="text-2xl">30% Rabatt für Neukunden</strong> – Testen Sie uns KOSTENLOS!
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -195,33 +192,33 @@ const HomePage = () => {
             {[
               {
                 icon: "💰",
-                title: "Faire Preise",
-                desc: "Sie bestimmen Ihr Budget – wir passen uns an. Keine versteckten Kosten!"
+                title: "Keine versteckten Kosten",
+                desc: "Transparente Preise. Was wir anbieten, kostet genau das – kein Cent mehr. Garantiert!"
               },
               {
                 icon: "⚡",
-                title: "Blitzschneller Service",
-                desc: "Terminanfrage heute – Reinigung morgen möglich. 24/7 Notdienst verfügbar."
+                title: "Heute anrufen, morgen sauber",
+                desc: "Express-Service verfügbar. Wir sind oft schon am nächsten Tag bei Ihnen – auch am Wochenende."
               },
               {
                 icon: "🌿",
-                title: "Umweltfreundlich",
-                desc: "100% biologisch abbaubare Reinigungsmittel für Ihre Gesundheit und die Umwelt."
+                title: "Ihre Gesundheit ist wichtig",
+                desc: "100% ökologische Reinigungsmittel. Sicher für Kinder, Haustiere und Allergiker."
               },
               {
                 icon: "✅",
-                title: "Qualitätsgarantie",
-                desc: "Nicht zufrieden? Wir kommen kostenlos zurück und machen es besser!"
+                title: "Nicht zufrieden? Geld zurück!",
+                desc: "Wenn Sie nicht 100% zufrieden sind, kommen wir kostenlos zurück oder Sie zahlen nichts."
               },
               {
                 icon: "🎯",
-                title: "Flexible Termine",
-                desc: "Wochenende, Feiertage, nachts – wir richten uns nach Ihnen."
+                title: "Flexibel nach Ihren Wünschen",
+                desc: "Nachts? Sonntags? Feiertags? Kein Problem – wir arbeiten, wann SIE es brauchen."
               },
               {
                 icon: "🏆",
-                title: "Erfahrenes Team",
-                desc: "Geschulte Mitarbeiter mit jahrelanger Erfahrung in der Hotelbranche."
+                title: "500+ zufriedene Kunden",
+                desc: "Täglich vertrauen Hotels, Schulen und Büros in SH auf unsere Arbeit. Werden Sie der Nächste!"
               }
             ].map((reason, index) => (
               <div key={index} className="bg-white rounded-xl p-6 hover:shadow-2xl transition-all duration-300 hover:scale-105">

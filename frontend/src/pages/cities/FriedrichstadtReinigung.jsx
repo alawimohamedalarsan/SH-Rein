@@ -23,6 +23,18 @@ const FriedrichstadtReinigung = () => {
         "Koldenbüttel",
         "Witzwort"
       ]}
+      reviews={[
+        {
+          stars: 5,
+          text: "Unser altes Fachwerkhaus wird mit viel Liebe gereinigt. Man merkt die Erfahrung mit historischen Gebäuden!",
+          author: "Familie Carstens, Café Friedrichstadt"
+        },
+        {
+          stars: 4,
+          text: "Zuverlässig und sorgfältig. Für unser Restaurant genau richtig.",
+          author: "Marco T., Restaurant an der Gracht"
+        }
+      ]}
     />
   );
 };

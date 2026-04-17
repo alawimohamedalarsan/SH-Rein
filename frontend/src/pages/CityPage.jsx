@@ -13,7 +13,8 @@ const CityPage = ({
   seoDescription,
   landmarks = [],
   surroundingCities = [],
-  cityImage = ""
+  cityImage = "",
+  reviews = []
 }) => {
   return (
     <div className="min-h-screen bg-white">
@@ -172,25 +173,20 @@ const CityPage = ({
           </h2>
           
           <div className="grid md:grid-cols-2 gap-6">
-            <Card className="p-6">
-              <div className="flex gap-1 mb-3">
-                {[1,2,3,4,5].map(i => <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />)}
-              </div>
-              <p className="text-gray-700 mb-4">
-                "Hervorragender Service! Unser Hotel in {cityName} war noch nie so sauber. Sehr empfehlenswert!"
-              </p>
-              <p className="text-gray-900 font-semibold">- Hotel in {cityName}</p>
-            </Card>
-            
-            <Card className="p-6">
-              <div className="flex gap-1 mb-3">
-                {[1,2,3,4,5].map(i => <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />)}
-              </div>
-              <p className="text-gray-700 mb-4">
-                "Schnell, zuverlässig und sehr gründlich. Perfekt für unsere Büroräume in {cityName}!"
-              </p>
-              <p className="text-gray-900 font-semibold">- Büro in {cityName}</p>
-            </Card>
+            {reviews && reviews.map((review, index) => (
+              <Card key={index} className="p-6">
+                <div className="flex gap-1 mb-3">
+                  {[...Array(5)].map((_, i) => (
+                    <Star 
+                      key={i} 
+                      className={`h-5 w-5 ${i < review.stars ? 'fill-yellow-400 text-yellow-400' : 'text-gray-300'}`} 
+                    />
+                  ))}
+                </div>
+                <p className="text-gray-700 mb-4">"{review.text}"</p>
+                <p className="text-gray-900 font-semibold">- {review.author}</p>
+              </Card>
+            ))}
           </div>
         </div>
       </section>

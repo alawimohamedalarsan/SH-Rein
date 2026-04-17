@@ -23,6 +23,18 @@ const MeldorfReinigung = () => {
         "Nindorf",
         "Barlt"
       ]}
+      reviews={[
+        {
+          stars: 5,
+          text: "Unsere Schule in Meldorf wird seit einem Jahr gereinigt. Immer zuverlässig, auch in den Ferien!",
+          author: "Schulleitung Grundschule Meldorf"
+        },
+        {
+          stars: 4,
+          text: "Sehr professionell und die Qualität stimmt. Manchmal etwas schwer telefonisch zu erreichen.",
+          author: "Gerhard M., Gemeindezentrum"
+        }
+      ]}
     />
   );
 };

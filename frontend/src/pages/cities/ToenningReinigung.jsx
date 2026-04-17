@@ -25,6 +25,18 @@ const ToenningReinigung = () => {
         "Kotzenbüll",
         "Oldenswort"
       ]}
+      reviews={[
+        {
+          stars: 5,
+          text: "Unser historisches Gebäude in Tönning wird mit viel Sorgfalt gereinigt. Sehr empfehlenswert!",
+          author: "Dr. Andrea L., Arztpraxis Tönning"
+        },
+        {
+          stars: 5,
+          text: "Pünktlich, zuverlässig und sehr gründlich. Genau das, was man braucht!",
+          author: "Michael B., Restaurant am Hafen"
+        }
+      ]}
     />
   );
 };
