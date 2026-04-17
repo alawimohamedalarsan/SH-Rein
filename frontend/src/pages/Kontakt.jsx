@@ -41,7 +41,7 @@ const KontaktPage = () => {
       const data = await response.json();
 
       if (response.ok) {
-        toast.success('تم إرسال رسالتك بنجاح! سنتواصل معك قريباً. ✅');
+        toast.success('Vielen Dank für Ihre Nachricht! Wir werden uns so schnell wie möglich bei Ihnen melden. ✅');
         setFormData({
           name: '',
           email: '',
@@ -50,11 +50,11 @@ const KontaktPage = () => {
           message: ''
         });
       } else {
-        toast.error('حدث خطأ أثناء إرسال الرسالة. يرجى المحاولة مرة أخرى.');
+        toast.error('Beim Senden Ihrer Nachricht ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.');
       }
     } catch (error) {
       console.error('Error:', error);
-      toast.error('حدث خطأ في الاتصال. يرجى المحاولة لاحقاً.');
+      toast.error('Verbindungsfehler. Bitte versuchen Sie es später erneut.');
     } finally {
       setIsSubmitting(false);
     }

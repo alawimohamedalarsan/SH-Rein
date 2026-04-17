@@ -1,0 +1,10 @@
+=== Neue Kontaktanfrage ===
+Datum: 2026-04-17T00:39:04.688981+00:00
+Name: Max Mustermann
+E-Mail: max@example.de
+Telefon: +49 155 123456
+Betreff: Anfrage für Büroreinigung
+Nachricht:
+Guten Tag, ich interessiere mich für Ihre Reinigungsdienste.
+E-Mail gesendet: Nein (gespeichert in Datei)
+==================================================
