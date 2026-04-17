@@ -1,0 +1,10 @@
+=== Neue Kontaktanfrage ===
+Datum: 2026-04-17T01:35:51.479566+00:00
+Name: Test mit EU
+E-Mail: test@beispiel.de
+Telefon: +49 155 123456
+Betreff: Test Zoho EU
+Nachricht:
+Test mit smtp.zoho.eu
+E-Mail gesendet: Ja
+==================================================

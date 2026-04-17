@@ -1,0 +1,10 @@
+=== Neue Kontaktanfrage ===
+Datum: 2026-04-17T01:36:17.550418+00:00
+Name: Hans Mueller
+E-Mail: hans@beispiel.de
+Telefon: +49 151 12345678
+Betreff: Anfrage Büroreinigung Heide
+Nachricht:
+Guten Tag, ich benötige eine wöchentliche Büroreinigung für unser Büro in Heide. Bitte kontaktieren Sie mich für ein Angebot.
+E-Mail gesendet: Ja
+==================================================
