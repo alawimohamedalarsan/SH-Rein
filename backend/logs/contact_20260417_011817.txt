@@ -1,0 +1,10 @@
+=== Neue Kontaktanfrage ===
+Datum: 2026-04-17T01:18:17.709411+00:00
+Name: Test Kunde 2
+E-Mail: kunde@beispiel.de
+Telefon: +49 155 777888
+Betreff: Test Zoho SMTP
+Nachricht:
+Dies ist ein Test mit smtp.zoho.com
+E-Mail gesendet: Nein (gespeichert in Datei)
+==================================================

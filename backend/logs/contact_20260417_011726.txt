@@ -1,0 +1,10 @@
+=== Neue Kontaktanfrage ===
+Datum: 2026-04-17T01:17:26.030998+00:00
+Name: Test Kunde
+E-Mail: test@beispiel.de
+Telefon: +49 155 999888
+Betreff: Test: E-Mail Versand über Zoho
+Nachricht:
+Dies ist eine Test-Nachricht, um zu prüfen, ob E-Mails über Zoho korrekt versendet werden.
+E-Mail gesendet: Nein (gespeichert in Datei)
+==================================================
