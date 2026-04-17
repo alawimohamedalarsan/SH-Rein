@@ -20,6 +20,8 @@ import WesselburenReinigung from "./pages/cities/WesselburenReinigung";
 import MeldorfReinigung from "./pages/cities/MeldorfReinigung";
 import FriedrichstadtReinigung from "./pages/cities/FriedrichstadtReinigung";
 
+import SchleswigHolsteinReinigung from "./pages/cities/SchleswigHolsteinReinigung";
+
 function App() {
   return (
     <HelmetProvider>
@@ -35,6 +37,7 @@ function App() {
               <Route path="/impressum" element={<ImpressumPage />} />
               <Route path="/datenschutz" element={<DatenschutzPage />} />
               {/* City Pages */}
+              <Route path="/reinigung-schleswig-holstein" element={<SchleswigHolsteinReinigung />} />
               <Route path="/reinigung-heide" element={<HeideReinigung />} />
               <Route path="/reinigung-buesum" element={<BuesumReinigung />} />
               <Route path="/reinigung-toenning" element={<ToenningReinigung />} />

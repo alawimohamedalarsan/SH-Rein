@@ -9,6 +9,7 @@ const HeideReinigung = () => {
       seoTitle="Reinigungsfirma Heide | SH-REIN - Nr.1 Reinigungsservice"
       seoDescription="Professionelle Reinigungsfirma in Heide ✓ Hotels ✓ Büros ✓ Ferienhäuser ✓ Winterdienst ✓ 30% Rabatt ☎ 0155 63277974"
       description="Als lokale Reinigungsfirma in Heide kennen wir die Stadt und ihre Anforderungen. Von der Innenstadt bis zu den Wohngebieten - wir sind schnell vor Ort!"
+      cityImage="https://images.unsplash.com/photo-1708012864133-56d0765538f6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwzfHxIZWlkZSUyMEdlcm1hbnklMjBjaXR5JTIwc3RyZWV0fGVufDB8fHx8MTc3NjQzNDgyMXww&ixlib=rb-4.1.0&q=85"
       landmarks={[
         "Heide Zentrum",
         "Marktplatz Heide",
@@ -17,6 +18,15 @@ const HeideReinigung = () => {
         "Gewerbegebiet Heide",
         "Süderstraße",
         "Brahmsstraße"
+      ]}
+      surroundingCities={[
+        "Lunden",
+        "Tellingstedt",
+        "Weddingstedt",
+        "Hennstedt",
+        "Ostrohe",
+        "Nordhastedt",
+        "Stelle-Wittenwurth"
       ]}
     />
   );

@@ -11,7 +11,9 @@ const CityPage = ({
   description,
   seoTitle,
   seoDescription,
-  landmarks = []
+  landmarks = [],
+  surroundingCities = [],
+  cityImage = ""
 }) => {
   return (
     <div className="min-h-screen bg-white">
@@ -21,9 +23,26 @@ const CityPage = ({
         keywords={`Reinigungsfirma ${cityName}, Gebäudereinigung ${cityName}, Hotelreinigung ${cityName}, Büroreinigung ${cityName}, Reinigungsservice ${cityName}, Hausmeisterservice ${cityName}`}
       />
 
-      {/* Hero Section */}
-      <section className="relative py-20 bg-gradient-to-br from-blue-900 via-blue-800 to-teal-700">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+      {/* Hero Section with City Image */}
+      <section className="relative py-20 bg-gradient-to-br from-blue-900 via-blue-800 to-teal-700 overflow-hidden">
+        {/* Background City Image */}
+        {cityImage && (
+          <div 
+            className="absolute inset-0 bg-cover bg-center opacity-20"
+            style={{ backgroundImage: `url(${cityImage})` }}
+          ></div>
+        )}
+        
+        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white z-10">
+          {/* Company Logo */}
+          <div className="mb-6 flex justify-center">
+            <img 
+              src="https://customer-assets.emergentagent.com/job_rein-sh-de/artifacts/ts19tpyp_snapedit_1745798583095.png"
+              alt="SH-REIN Logo"
+              className="h-16 w-auto object-contain"
+            />
+          </div>
+          
           <h1 className="text-4xl md:text-6xl font-bold mb-6">
             Reinigungsfirma in {cityName}
           </h1>
@@ -117,6 +136,28 @@ const CityPage = ({
                 <span key={index} className="px-4 py-2 bg-teal-100 text-teal-800 rounded-full text-sm font-medium">
                   {landmark}
                 </span>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Umgebung - Surrounding Cities */}
+      {surroundingCities.length > 0 && (
+        <section className="py-16 bg-gradient-to-br from-gray-50 to-blue-50">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-3xl font-bold text-gray-900 text-center mb-4">
+              Auch in der Umgebung von {cityName}
+            </h2>
+            <p className="text-center text-gray-600 mb-8">
+              Wir sind auch in folgenden Orten für Sie da:
+            </p>
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+              {surroundingCities.map((city, index) => (
+                <div key={index} className="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center">
+                  <MapPin className="h-5 w-5 text-teal-600 mx-auto mb-2" />
+                  <p className="text-gray-800 font-medium">{city}</p>
+                </div>
               ))}
             </div>
           </div>
