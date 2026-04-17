@@ -12,6 +12,13 @@ import ImpressumPage from "./pages/Impressum";
 import DatenschutzPage from "./pages/Datenschutz";
 import LeistungenPage from "./pages/Leistungen";
 import GaleriePage from "./pages/Galerie";
+import HeideReinigung from "./pages/cities/HeideReinigung";
+import BuesumReinigung from "./pages/cities/BuesumReinigung";
+import ToenningReinigung from "./pages/cities/ToenningReinigung";
+import SPOReinigung from "./pages/cities/SPOReinigung";
+import WesselburenReinigung from "./pages/cities/WesselburenReinigung";
+import MeldorfReinigung from "./pages/cities/MeldorfReinigung";
+import FriedrichstadtReinigung from "./pages/cities/FriedrichstadtReinigung";
 
 function App() {
   return (
@@ -27,6 +34,14 @@ function App() {
               <Route path="/kontakt" element={<KontaktPage />} />
               <Route path="/impressum" element={<ImpressumPage />} />
               <Route path="/datenschutz" element={<DatenschutzPage />} />
+              {/* City Pages */}
+              <Route path="/reinigung-heide" element={<HeideReinigung />} />
+              <Route path="/reinigung-buesum" element={<BuesumReinigung />} />
+              <Route path="/reinigung-toenning" element={<ToenningReinigung />} />
+              <Route path="/reinigung-sankt-peter-ording" element={<SPOReinigung />} />
+              <Route path="/reinigung-wesselburen" element={<WesselburenReinigung />} />
+              <Route path="/reinigung-meldorf" element={<MeldorfReinigung />} />
+              <Route path="/reinigung-friedrichstadt" element={<FriedrichstadtReinigung />} />
             </Routes>
           </div>
           <Footer />

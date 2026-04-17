@@ -155,18 +155,18 @@ const HomePage = () => {
           
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4">
             {[
-              { name: "Heide", icon: "🏙️" },
-              { name: "Büsum", icon: "🌊" },
-              { name: "Tönning", icon: "⚓" },
-              { name: "Sankt Peter-Ording", icon: "🏖️" },
-              { name: "Wesselburen", icon: "🏘️" },
-              { name: "Meldorf", icon: "🏛️" },
-              { name: "Friedrichstadt", icon: "🎭" }
+              { name: "Heide", icon: "🏙️", link: "/reinigung-heide" },
+              { name: "Büsum", icon: "🌊", link: "/reinigung-buesum" },
+              { name: "Tönning", icon: "⚓", link: "/reinigung-toenning" },
+              { name: "Sankt Peter-Ording", icon: "🏖️", link: "/reinigung-sankt-peter-ording" },
+              { name: "Wesselburen", icon: "🏘️", link: "/reinigung-wesselburen" },
+              { name: "Meldorf", icon: "🏛️", link: "/reinigung-meldorf" },
+              { name: "Friedrichstadt", icon: "🎭", link: "/reinigung-friedrichstadt" }
             ].map((city, index) => (
-              <div key={index} className="text-center p-4 bg-gradient-to-br from-teal-50 to-blue-50 rounded-xl hover:shadow-lg transition-all duration-300 hover:scale-105">
+              <Link key={index} to={city.link} className="text-center p-4 bg-gradient-to-br from-teal-50 to-blue-50 rounded-xl hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
                 <div className="text-3xl mb-2">{city.icon}</div>
                 <p className="font-semibold text-gray-900 text-sm">{city.name}</p>
-              </div>
+              </Link>
             ))}
           </div>
           
