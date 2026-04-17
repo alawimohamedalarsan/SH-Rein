@@ -15,9 +15,7 @@ const HeideReinigung = () => {
         "Marktplatz Heide",
         "Heider Stadtpark",
         "Bahnhof Heide",
-        "Gewerbegebiet Heide",
-        "Süderstraße",
-        "Brahmsstraße"
+        "Gewerbegebiet Heide"
       ]}
       surroundingCities={[
         "Lunden",

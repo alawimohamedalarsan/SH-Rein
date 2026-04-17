@@ -15,10 +15,9 @@ const SPOReinigung = () => {
         "Dünen-Therme",
         "Pfahlbauten",
         "Strandpromenade",
-        "Dorf",
-        "Bad",
-        "Böhl",
-        "Ordinger Straße"
+        "Dorf Sankt Peter",
+        "Bad Sankt Peter",
+        "Böhl"
       ]}
       surroundingCities={[
         "Tating",

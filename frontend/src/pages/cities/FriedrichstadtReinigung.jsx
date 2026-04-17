@@ -13,9 +13,8 @@ const FriedrichstadtReinigung = () => {
       landmarks={[
         "Grachten Friedrichstadt",
         "Marktplatz",
-        "Altstadt",
-        "Treene",
-        "Prinzenstraße"
+        "Altstadt Friedrichstadt",
+        "Treene"
       ]}
       surroundingCities={[
         "Schwabstedt",

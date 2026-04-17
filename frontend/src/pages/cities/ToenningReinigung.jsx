@@ -15,8 +15,7 @@ const ToenningReinigung = () => {
         "Eider-Sperrwerk",
         "Marktplatz Tönning",
         "Packhaus",
-        "Altstadt Tönning",
-        "Am Markt"
+        "Altstadt Tönning"
       ]}
       surroundingCities={[
         "Katingsiel",

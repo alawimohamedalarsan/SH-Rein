@@ -16,8 +16,7 @@ const BuesumReinigung = () => {
         "Deich Büsum",
         "Strandpromenade",
         "Museumshafen",
-        "Lighthouse Hotel",
-        "Alte Familienstraße"
+        "Leuchtturm"
       ]}
       surroundingCities={[
         "Westerdeichstrich",

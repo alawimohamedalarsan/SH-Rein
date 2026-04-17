@@ -96,8 +96,8 @@ const HomePage = () => {
           </div>
           
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-            <span className="block">Wechseln Sie jetzt zu SH-REIN!</span>
-            <span className="block text-3xl md:text-5xl mt-3 text-teal-300">Die Nr. 1 Reinigungsfirma in Schleswig-Holstein</span>
+            <span className="block text-6xl md:text-8xl">SH-REIN</span>
+            <span className="block text-3xl md:text-4xl mt-4 text-teal-300">Ihre Nr. 1 Reinigungsfirma in Schleswig-Holstein</span>
           </h1>
           
           <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto leading-relaxed font-semibold">
@@ -105,7 +105,7 @@ const HomePage = () => {
           </p>
           
           <p className="text-lg md:text-xl mb-10 max-w-2xl mx-auto">
-            <strong>30% Rabatt für Neukunden</strong> – Testen Sie uns KOSTENLOS und wechseln Sie zu echter Qualität!
+            <strong>30% Rabatt für Neukunden</strong> – Testen Sie uns KOSTENLOS und erleben Sie echte Qualität!
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
