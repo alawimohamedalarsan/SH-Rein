@@ -6,7 +6,7 @@ const ToenningReinigung = () => {
     <CityPage 
       cityName="Tönning"
       cityNameDe="Tönning"
-      seoTitle="Reinigungsfirma Tönning | Gebäudereinigung & Büroreinigung"
+      seoTitle="SH-REIN Reinigungsdienst Tönning | Reinigungsservice Tönning"
       seoDescription="🏛️ Reinigungsfirma Tönning ✓ Büroreinigung ✓ Gebäudereinigung ✓ Historische Gebäude ✓ Hausmeisterservice ☎ 0155 63277974 - Jetzt Angebot!"
       description="Ihr zuverlässiger Partner für Reinigung in Tönning. Von historischen Gebäuden bis zu modernen Büros - wir reinigen alles professionell!"
       cityImage="https://images.unsplash.com/photo-1542476537-de736dc63354?crop=entropy&cs=srgb&fm=jpg&q=85"

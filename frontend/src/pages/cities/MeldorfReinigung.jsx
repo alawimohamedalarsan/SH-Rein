@@ -6,7 +6,7 @@ const MeldorfReinigung = () => {
     <CityPage 
       cityName="Meldorf"
       cityNameDe="Meldorf"
-      seoTitle="Reinigungsfirma Meldorf | Büro & Schulreinigung - Gebäudereinigung"
+      seoTitle="SH-REIN Reinigungsdienst Meldorf | Reinigungsservice Meldorf"
       seoDescription="🏫 Reinigungsfirma Meldorf ✓ Büroreinigung ✓ Schulreinigung ✓ Gebäudereinigung ✓ Hausmeisterservice ✓ 30% Rabatt ☎ 0155 63277974"
       description="Ihre Reinigungsfirma in Meldorf für Büros, Schulen und öffentliche Gebäude. Zuverlässig und gründlich!"
       cityImage="https://images.unsplash.com/photo-1764725244330-75de3fbefbd2?crop=entropy&cs=srgb&fm=jpg&q=85"
