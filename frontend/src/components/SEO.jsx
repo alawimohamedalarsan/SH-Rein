@@ -209,7 +209,7 @@ const SEO = ({
             "contactType": "customer service",
             "email": "info@sh-rein.de",
             "areaServed": "DE",
-            "availableLanguage": ["German", "Arabic"]
+            "availableLanguage": "German"
           },
           "sameAs": [
             "https://business.google.com/sh-rein"
