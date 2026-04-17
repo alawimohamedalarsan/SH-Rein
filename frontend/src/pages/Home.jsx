@@ -96,17 +96,16 @@ const HomePage = () => {
           </div>
           
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-            <span className="block">SH-REIN</span>
-            <span className="block text-2xl md:text-3xl mt-2 text-teal-200 font-medium">(Schleswig-Holstein Reinigungsdienste)</span>
-            <span className="block text-3xl md:text-5xl mt-3 text-teal-300">Reinigungsdienst & Hausmeister</span>
+            <span className="block">Wechseln Sie jetzt zu SH-REIN!</span>
+            <span className="block text-3xl md:text-5xl mt-3 text-teal-300">Die Nr. 1 Reinigungsfirma in Schleswig-Holstein</span>
           </h1>
           
-          <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto leading-relaxed">
-            Dampfreinigung · Grundreinigung · Umweltfreundliche Reinigung · Baureinigung
+          <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto leading-relaxed font-semibold">
+            Heide · Büsum · Tönning · Sankt Peter-Ording · Wesselburen · Meldorf · Friedrichstadt
           </p>
           
           <p className="text-lg md:text-xl mb-10 max-w-2xl mx-auto">
-            Ihr Ferienhaus oder Hotel in Schleswig-Holstein & Hamburg verdient makellose Sauberkeit
+            <strong>30% Rabatt für Neukunden</strong> – Testen Sie uns KOSTENLOS und wechseln Sie zu echter Qualität!
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -140,6 +139,108 @@ const HomePage = () => {
         </div>
         
         <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-white to-transparent"></div>
+      </section>
+
+      {/* Standorte Section - WICHTIG FÜR SEO */}
+      <section className="py-16 bg-white border-b border-gray-200">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Wir sind für Sie da in ganz Schleswig-Holstein
+            </h2>
+            <p className="text-lg text-gray-600">
+              Professionelle Reinigungsdienstleistungen in Ihrer Nähe
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4">
+            {[
+              { name: "Heide", icon: "🏙️" },
+              { name: "Büsum", icon: "🌊" },
+              { name: "Tönning", icon: "⚓" },
+              { name: "Sankt Peter-Ording", icon: "🏖️" },
+              { name: "Wesselburen", icon: "🏘️" },
+              { name: "Meldorf", icon: "🏛️" },
+              { name: "Friedrichstadt", icon: "🎭" }
+            ].map((city, index) => (
+              <div key={index} className="text-center p-4 bg-gradient-to-br from-teal-50 to-blue-50 rounded-xl hover:shadow-lg transition-all duration-300 hover:scale-105">
+                <div className="text-3xl mb-2">{city.icon}</div>
+                <p className="font-semibold text-gray-900 text-sm">{city.name}</p>
+              </div>
+            ))}
+          </div>
+          
+          <div className="mt-8 text-center">
+            <p className="text-gray-700 font-medium">
+              <MapPin className="inline h-5 w-5 text-teal-600 mr-2" />
+              Schnelle Anfahrt in unter 30 Minuten in ganz Dithmarschen
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Warum SH-REIN Section */}
+      <section className="py-16 bg-gradient-to-br from-teal-600 to-blue-700">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+              Warum SH-REIN wählen?
+            </h2>
+            <p className="text-xl text-teal-100 max-w-3xl mx-auto">
+              Über 500 zufriedene Kunden in Schleswig-Holstein vertrauen uns bereits
+            </p>
+          </div>
+          
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[
+              {
+                icon: "💰",
+                title: "Faire Preise",
+                desc: "Sie bestimmen Ihr Budget – wir passen uns an. Keine versteckten Kosten!"
+              },
+              {
+                icon: "⚡",
+                title: "Blitzschneller Service",
+                desc: "Terminanfrage heute – Reinigung morgen möglich. 24/7 Notdienst verfügbar."
+              },
+              {
+                icon: "🌿",
+                title: "Umweltfreundlich",
+                desc: "100% biologisch abbaubare Reinigungsmittel für Ihre Gesundheit und die Umwelt."
+              },
+              {
+                icon: "✅",
+                title: "Qualitätsgarantie",
+                desc: "Nicht zufrieden? Wir kommen kostenlos zurück und machen es besser!"
+              },
+              {
+                icon: "🎯",
+                title: "Flexible Termine",
+                desc: "Wochenende, Feiertage, nachts – wir richten uns nach Ihnen."
+              },
+              {
+                icon: "🏆",
+                title: "Erfahrenes Team",
+                desc: "Geschulte Mitarbeiter mit jahrelanger Erfahrung in der Hotelbranche."
+              }
+            ].map((reason, index) => (
+              <div key={index} className="bg-white rounded-xl p-6 hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                <div className="text-4xl mb-3">{reason.icon}</div>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">{reason.title}</h3>
+                <p className="text-gray-600">{reason.desc}</p>
+              </div>
+            ))}
+          </div>
+          
+          <div className="mt-12 text-center">
+            <Link to="/kontakt">
+              <Button size="lg" className="bg-white text-teal-700 hover:bg-gray-100 px-10 py-6 text-lg font-bold rounded-xl shadow-2xl hover:shadow-3xl transition-all duration-300 hover:scale-110">
+                <Phone className="mr-2 h-6 w-6" />
+                Kostenloses Angebot anfordern
+              </Button>
+            </Link>
+          </div>
+        </div>
       </section>
 
       {/* Trust Section */}
