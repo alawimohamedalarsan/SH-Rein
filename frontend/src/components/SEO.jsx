@@ -1,7 +1,7 @@
 import { Helmet } from 'react-helmet-async';
 
 const SEO = ({ 
-  title = "SH-REIN Reinigungsfirma | Heide · Büsum · Tönning · Sankt Peter-Ording · Wesselburen · Meldorf",
+  title = "SH-REIN Reinigungsdienst | Reinigungsservice Schleswig-Holstein",
   description = "🏆 Nr.1 Reinigungsfirma in SH ✓ 30% RABATT für Neukunden ✓ Heute anrufen - morgen sauber ✓ Hotels, Büros, Ferienhäuser ✓ 24/7 Service ☎ 0155 63277974 - JETZT KOSTENLOS TESTEN!",
   keywords = "Reinigungsfirma Heide, Reinigungsdienst Büsum, Gebäudereinigung Tönning, Hotelreinigung Sankt Peter-Ording, Büroreinigung Wesselburen, Reinigungsservice Meldorf, Hausmeisterservice Friedrichstadt, Winterdienst Schleswig-Holstein, Schneeräumung Heide, Fensterreinigung Büsum, Treppenhausreinigung Tönning, Malerarbeiten Sankt Peter-Ording, Grundreinigung Wesselburen, Unterhaltsreinigung Meldorf, Baureinigung Friedrichstadt, Reinigungsfirma Schleswig-Holstein",
   canonical = "https://sh-rein.de",
