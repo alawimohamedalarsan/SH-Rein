@@ -224,6 +224,78 @@ const CityPage = ({
           </div>
         </div>
       </section>
+
+      {/* Schema.org LocalBusiness for City */}
+      <script type="application/ld+json">
+        {JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": `SH-REIN Reinigungsdienste ${cityName}`,
+          "image": "https://customer-assets.emergentagent.com/job_rein-sh-de/artifacts/ts19tpyp_snapedit_1745798583095.png",
+          "logo": "https://customer-assets.emergentagent.com/job_rein-sh-de/artifacts/ts19tpyp_snapedit_1745798583095.png",
+          "@id": `https://www.sh-rein.de/reinigung-${cityName.toLowerCase().replace(/\s/g, '-')}`,
+          "url": `https://www.sh-rein.de/reinigung-${cityName.toLowerCase().replace(/\s/g, '-')}`,
+          "telephone": "+4915563277974",
+          "email": "info@sh-rein.de",
+          "priceRange": "€€",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": cityName,
+            "addressRegion": "Schleswig-Holstein",
+            "addressCountry": "DE"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": cityName
+          },
+          "description": seoDescription,
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": `Reinigungsdienstleistungen in ${cityName}`,
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": `Hotelreinigung ${cityName}`,
+                  "description": `Professionelle Hotelreinigung in ${cityName}`
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": `Büroreinigung ${cityName}`,
+                  "description": `Gewerbliche Büroreinigung in ${cityName}`
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": `Gebäudereinigung ${cityName}`,
+                  "description": `Professionelle Gebäudereinigung in ${cityName}`
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": `Winterdienst ${cityName}`,
+                  "description": `Schneeräumung und Streudienst in ${cityName}`
+                }
+              }
+            ]
+          },
+          "aggregateRating": reviews && reviews.length > 0 ? {
+            "@type": "AggregateRating",
+            "ratingValue": (reviews.reduce((sum, r) => sum + r.stars, 0) / reviews.length).toFixed(1),
+            "reviewCount": reviews.length,
+            "bestRating": "5",
+            "worstRating": "1"
+          } : undefined
+        })}
+      </script>
     </div>
   );
 };

@@ -6,8 +6,8 @@ const MeldorfReinigung = () => {
     <CityPage 
       cityName="Meldorf"
       cityNameDe="Meldorf"
-      seoTitle="Reinigungsfirma Meldorf | Büro & Gebäudereinigung"
-      seoDescription="Professionelle Reinigungsfirma in Meldorf ✓ Büroreinigung ✓ Schulen ✓ Hausmeisterservice ☎ 0155 63277974"
+      seoTitle="Reinigungsfirma Meldorf | Büro & Schulreinigung - Gebäudereinigung"
+      seoDescription="🏫 Reinigungsfirma Meldorf ✓ Büroreinigung ✓ Schulreinigung ✓ Gebäudereinigung ✓ Hausmeisterservice ✓ 30% Rabatt ☎ 0155 63277974"
       description="Ihre Reinigungsfirma in Meldorf für Büros, Schulen und öffentliche Gebäude. Zuverlässig und gründlich!"
       cityImage="https://images.unsplash.com/photo-1764725244330-75de3fbefbd2?crop=entropy&cs=srgb&fm=jpg&q=85"
       landmarks={[

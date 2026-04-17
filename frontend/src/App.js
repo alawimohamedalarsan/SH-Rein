@@ -11,6 +11,7 @@ import KontaktPage from "./pages/Kontakt";
 import ImpressumPage from "./pages/Impressum";
 import DatenschutzPage from "./pages/Datenschutz";
 import LeistungenPage from "./pages/Leistungen";
+import ReinigungstippsPage from "./pages/Reinigungstipps";
 import GaleriePage from "./pages/Galerie";
 import HeideReinigung from "./pages/cities/HeideReinigung";
 import BuesumReinigung from "./pages/cities/BuesumReinigung";
@@ -32,6 +33,7 @@ function App() {
             <Routes>
               <Route path="/" element={<HomePage />} />
               <Route path="/leistungen" element={<LeistungenPage />} />
+              <Route path="/reinigungstipps" element={<ReinigungstippsPage />} />
               <Route path="/galerie" element={<GaleriePage />} />
               <Route path="/kontakt" element={<KontaktPage />} />
               <Route path="/impressum" element={<ImpressumPage />} />
