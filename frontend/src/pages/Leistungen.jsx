@@ -51,7 +51,7 @@ const LeistungenPage = () => {
       title: "Schulen & Kindergärten",
       description: "Für strahlende Klassenzimmer und glückliche Kinder – Sauberkeit ist unser Motto!",
       details: [
-        "Kindersichere Bio-Reinigungsmittel",
+        "Kindersichere ökologische Reinigungsmittel",
         "Klassenzimmer und Spielbereiche",
         "Sanitäranlagen-Desinfektion",
         "Turnhallen und Gemeinschaftsräume",
@@ -130,8 +130,8 @@ const LeistungenPage = () => {
       icon: CheckCircle2
     },
     {
-      title: "Bio-Reinigung",
-      description: "100% ökologische Reinigungsmittel – schonend für Umwelt und Gesundheit",
+      title: "Ökologische Reinigung",
+      description: "100% umweltfreundliche Reinigungsmittel – sicher für Familie, Haustiere und Umwelt",
       icon: Leaf
     },
     {
