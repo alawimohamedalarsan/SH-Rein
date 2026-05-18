@@ -1,6 +1,7 @@
 import React from 'react';
 import { Card, CardContent } from '../components/ui/card';
 import { Building2, Home, School, Leaf, Sparkles, CheckCircle2, Snowflake, Wrench, Paintbrush } from 'lucide-react';
+import SEO from '../components/SEO';
 
 const LeistungenPage = () => {
   const services = [
@@ -143,6 +144,13 @@ const LeistungenPage = () => {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEO 
+        title="Unsere Leistungen | SH-REIN Reinigungsdienste"
+        description="✓ Hotelreinigung ✓ Ferienwohnungen ✓ Büroreinigung ✓ Schulreinigung ✓ Winterdienst ✓ Hausmeisterservice ✓ Malerarbeiten ✓ 24/7 Service ☎ 0155 63277974"
+        keywords="Hotelreinigung, Ferienwohnungsreinigung, Büroreinigung, Schulreinigung, Winterdienst, Hausmeisterservice, Malerarbeiten, Gebäudereinigung"
+        canonical="https://sh-rein.de/leistungen"
+      />
+      
       {/* Hero Section */}
       <section className="relative py-20 bg-gradient-to-br from-blue-900 via-blue-800 to-teal-700 text-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

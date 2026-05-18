@@ -1,9 +1,16 @@
 import React from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
+import SEO from '../components/SEO';
 
 const ImpressumPage = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-teal-50 py-20">
+      <SEO 
+        title="Impressum | SH-REIN Reinigungsdienste"
+        description="Impressum und rechtliche Angaben von SH-REIN Reinigungsdienste, Heide, Schleswig-Holstein"
+        canonical="https://sh-rein.de/impressum"
+      />
+      
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <Card className="border-none shadow-xl">
           <CardHeader>

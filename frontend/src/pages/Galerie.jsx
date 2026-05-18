@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Card, CardContent } from '../components/ui/card';
 import { ArrowRight, X } from 'lucide-react';
+import SEO from '../components/SEO';
 
 const GaleriePage = () => {
   const [selectedImage, setSelectedImage] = useState(null);
@@ -52,6 +53,13 @@ const GaleriePage = () => {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-teal-50 py-20">
+      <SEO 
+        title="Galerie | SH-REIN Reinigungsdienste - Vorher/Nachher Bilder"
+        description="Sehen Sie die Ergebnisse unserer professionellen Reinigungsarbeiten ✓ Vorher/Nachher Bilder ✓ Hotels ✓ Büros ✓ Wohnungen ✓ Schleswig-Holstein"
+        keywords="Reinigung Galerie, Vorher Nachher, Reinigungsergebnisse, Hotelreinigung Bilder, Büroreinigung Beispiele"
+        canonical="https://sh-rein.de/galerie"
+      />
+      
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">

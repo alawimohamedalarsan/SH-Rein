@@ -73,6 +73,10 @@ app.include_router(api_router)
 from routes.contact import router as contact_router
 app.include_router(contact_router)
 
+# Import and include SEO routes (sitemap.xml, robots.txt)
+from routes.seo import router as seo_router
+app.include_router(seo_router)
+
 app.add_middleware(
     CORSMiddleware,
     allow_credentials=True,

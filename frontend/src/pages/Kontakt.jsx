@@ -6,6 +6,7 @@ import { Textarea } from '../components/ui/textarea';
 import { Label } from '../components/ui/label';
 import { Phone, Mail, MapPin, Send, CheckCircle2 } from 'lucide-react';
 import { toast } from 'sonner';
+import SEO from '../components/SEO';
 
 const KontaktPage = () => {
   const [formData, setFormData] = useState({
@@ -62,6 +63,13 @@ const KontaktPage = () => {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-teal-50 py-20">
+      <SEO 
+        title="Kontakt | SH-REIN Reinigungsdienste - Jetzt Angebot anfordern"
+        description="Kontaktieren Sie uns für professionelle Reinigung ✓ 24/7 Erreichbar ✓ Kostenloser Kostenvoranschlag ✓ info@sh-rein.de ✓ ☎ 0155 63277974"
+        keywords="Kontakt Reinigungsfirma, Angebot Reinigung, Reinigung anfragen, Heide Kontakt"
+        canonical="https://sh-rein.de/kontakt"
+      />
+      
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
